@@ -15,7 +15,15 @@ class LottoService {
 
     fun buyLotto(amount: Int): List<Lotto> {
         val count = amount / LOTTO_PRICE
-        return List(count) { Lotto(pickUniqueNumbersInRange(LOTTO_START_NUMBER, LOTTO_END_NUMBER, LOTTO_PICK_COUNT)) }
+        return List(count) {
+            Lotto(
+                pickUniqueNumbersInRange(
+                    LOTTO_START_NUMBER,
+                    LOTTO_END_NUMBER,
+                    LOTTO_PICK_COUNT
+                ).sorted()
+            )
+        }
     }
 
     fun calLottoNumbers(lotto: List<Lotto>, winningLotto: WinningLotto): LottoResult {
