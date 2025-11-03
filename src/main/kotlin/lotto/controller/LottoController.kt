@@ -39,12 +39,12 @@ class LottoController(
         }
     }
 
-    private fun bonusNumberInput(): Int {
+    private fun createBonusNumber(): Int {
         while (true) {
             try {
                 lottoView.printGuidanceMessage(GuidanceMessage.BonusLottoNumber)
-                val bonusNumber = lottoView.getLottoInput()
-                return InputValidator.parseNumberInput(bonusNumber)
+                val input = lottoView.getLottoInput()
+                return InputValidator.parseNumberInput(input)
             } catch (e: IllegalArgumentException) {
                 println(e.message)
             }
