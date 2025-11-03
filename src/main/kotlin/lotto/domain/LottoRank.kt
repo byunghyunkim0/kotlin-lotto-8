@@ -1,5 +1,7 @@
 package lotto.domain
 
+import java.text.DecimalFormat
+
 enum class LottoRank(
     val matchCount: Int,
     val prize: Long,
@@ -23,5 +25,10 @@ enum class LottoRank(
                 else -> DEFAULT
             }
         }
+    }
+
+    fun description(count: Int): String {
+        val formatter = DecimalFormat("#,###")
+        return "${matchCount}개 일치${if (bonus) ", 보너스 볼 일치" else ""} (${formatter.format(prize)}원) - ${count}개"
     }
 }
