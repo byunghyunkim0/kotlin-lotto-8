@@ -29,6 +29,7 @@ class LottoView {
     }
 
     fun printMyRateReturn(lottoResult: LottoResult) {
-        println("총 수익률은 ${lottoResult.rateReturn()}%입니다.")
+        val rate = lottoResult.rateReturn()
+        println("총 수익률은 ${String.format("%.1f", rate)}%입니다.")
     }
 }
