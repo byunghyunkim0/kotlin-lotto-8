@@ -26,12 +26,13 @@ class LottoController(
         }
     }
 
-    private fun winningNumbersInput(): List<Int> {
+    private fun createWinningNumbers(): Lotto {
         while (true) {
             try {
                 lottoView.printGuidanceMessage(GuidanceMessage.WinningLottoNumbers)
-                val winningLotto = lottoView.getLottoInput()
-                return InputValidator.parseNumbersInput(winningLotto)
+                val input = lottoView.getLottoInput()
+                val winningLotto = InputValidator.parseNumbersInput(input)
+                return Lotto(winningLotto)
             } catch (e: IllegalArgumentException) {
                 println(e.message)
             }
