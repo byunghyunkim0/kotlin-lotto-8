@@ -33,7 +33,7 @@
         - `[ERROR] 로또 번호는 1부터 45 사이의 숫자여야 합니다.`
     - [ ] 당첨 번호의 개수가 6개가 아니면 `IllegalArgumentException`을 발생시킨다.
         - `[ERROR] 로또 당첨 번호는 6개의 중복되지 않는 숫자여야 합니다.`
-    - [ ] 중복된 당첨 번호가 있다면 `IllegalArgumentException`을 발생시킨다.
+    - [ ] 중복된 당첨 번호가 있다면 `IllegalStateException`을 발생시킨다.
         - `[ERROR] 로또 당첨 번호는 6개의 중복되지 않는 숫자여야 합니다.`
 
 보너스 번호 입력 기능
