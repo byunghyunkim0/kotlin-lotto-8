@@ -1,5 +1,6 @@
 package lotto.domain
 
+import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.assertThrows
 
@@ -37,5 +38,21 @@ class WinningLottoTest {
         assertThrows<IllegalArgumentException> {
             WinningLotto(listOf(1, 2, 3, 4, 5, 6), 0)
         }
+    }
+
+    @Test
+    fun `1등 당첨 테스트`() {
+        val winningLotto = WinningLotto(listOf(1, 2, 3, 4, 5, 6), 7)
+        val lotto = Lotto(listOf(1, 2, 3, 4, 5, 6))
+
+        assertThat(winningLotto.calRank(lotto)).isEqualTo(LottoRank.FIRST)
+    }
+
+    @Test
+    fun `2등 당첨 테스트`() {
+        val winningLotto = WinningLotto(listOf(1, 2, 3, 4, 5, 6), 7)
+        val lotto = Lotto(listOf(1, 2, 3, 4, 5, 7))
+
+        assertThat(winningLotto.calRank(lotto)).isEqualTo(LottoRank.SECOND)
     }
 }
