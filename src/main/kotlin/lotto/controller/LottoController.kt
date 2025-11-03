@@ -1,6 +1,7 @@
 package lotto.controller
 
 import lotto.domain.Lotto
+import lotto.domain.WinningLotto
 import lotto.service.LottoService
 import lotto.view.GuidanceMessage
 import lotto.view.InputValidator
@@ -46,6 +47,19 @@ class LottoController(
                 val input = lottoView.getLottoInput()
                 return InputValidator.parseNumberInput(input)
             } catch (e: IllegalArgumentException) {
+                println(e.message)
+            }
+        }
+    }
+
+    private fun createWinningLotto(): WinningLotto {
+        while (true) {
+            try {
+                val winningNumbers = createWinningNumbers()
+                val bonusNumber = createBonusNumber()
+
+                return WinningLotto(winningNumbers, bonusNumber)
+            } catch (e: IllegalStateException) {
                 println(e.message)
             }
         }

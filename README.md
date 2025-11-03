@@ -165,6 +165,6 @@ Validator
 
 - [ ] `run()`: Service의 로직 처리, View에 결과 전달, 예외 처리
 - [x] `createLottoNumbers()`: 로또 금액을 받고 로또를 생성하는 Controller
-- [ ] `createWinningLotto()`: 당첨 로또를 생성하는 Controller
+- [x] `createWinningLotto()`: 당첨 로또를 생성하는 Controller
 - [x] `createWinningNumbers()`: 로또 당첨 번호를 받고 로또 당첨 번호를 생성하는 Controller
 - [x] `createBonusNumber()`: 보너스 번호를 받고 오류 처리하는 Controller
