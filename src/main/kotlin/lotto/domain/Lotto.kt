@@ -11,4 +11,8 @@ class Lotto(private val numbers: List<Int>) {
     fun getNumbers(): List<Int> {
         return numbers.toList()
     }
+
+    override fun toString(): String {
+        return "[${numbers.joinToString(", ")}]"
+    }
 }
