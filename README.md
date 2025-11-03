@@ -107,8 +107,8 @@ Class
     - [x] 로또 번호가 1~45 사이의 숫자가 아니라면 예외 처리
 
 - [ ] `WinningLotto`: 당첨 로또 번호를 저장하는 객체
-    - [ ] `winningNumbers`: 당첨 로또를 저장하는 리스트
-    - [ ] `bonusNumber`: 보너스 번호
+    - [x] `winningNumbers`: 당첨 로또를 저장하는 리스트
+    - [x] `bonusNumber`: 보너스 번호
     - [ ] `calRank()`: 로또가 당첨됬는지 계산하는 메서드
     - 유효성 검사
     - [ ] 로또 숫자의 개수가 6개가 아니라면 예외 처리
