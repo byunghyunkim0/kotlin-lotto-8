@@ -22,41 +22,41 @@ class LottoController(
     }
 
     private fun createLottoNumbers(): List<Lotto> {
-        while (true) {
-            try {
-                lottoView.printGuidanceMessage(GuidanceMessage.LottoAmount)
-                val input = lottoView.getLottoInput()
-                val amount = InputValidator.parseAmountInput(input)
-                return lottoService.buyLotto(amount)
-            } catch (e: IllegalArgumentException) {
-                println(e.message)
-            }
+        try {
+            lottoView.printGuidanceMessage(GuidanceMessage.LottoAmount)
+            val input = lottoView.getLottoInput()
+            val amount = InputValidator.parseAmountInput(input)
+            return lottoService.buyLotto(amount)
+        } catch (e: IllegalArgumentException) {
+            println(e.message)
+            createLottoNumbers()
         }
+        return emptyList()
     }
 
     private fun createWinningNumbers(): Lotto {
-        while (true) {
-            try {
-                lottoView.printGuidanceMessage(GuidanceMessage.WinningLottoNumbers)
-                val input = lottoView.getLottoInput()
-                val winningLotto = InputValidator.parseNumbersInput(input)
-                return Lotto(winningLotto)
-            } catch (e: IllegalArgumentException) {
-                println(e.message)
-            }
+        try {
+            lottoView.printGuidanceMessage(GuidanceMessage.WinningLottoNumbers)
+            val input = lottoView.getLottoInput()
+            val winningLotto = InputValidator.parseNumbersInput(input)
+            return Lotto(winningLotto)
+        } catch (e: IllegalArgumentException) {
+            println(e.message)
+            createWinningNumbers()
         }
+        return Lotto(emptyList())
     }
 
     private fun createBonusNumber(): Int {
-        while (true) {
-            try {
-                lottoView.printGuidanceMessage(GuidanceMessage.BonusLottoNumber)
-                val input = lottoView.getLottoInput()
-                return InputValidator.parseNumberInput(input)
-            } catch (e: IllegalArgumentException) {
-                println(e.message)
-            }
+        try {
+            lottoView.printGuidanceMessage(GuidanceMessage.BonusLottoNumber)
+            val input = lottoView.getLottoInput()
+            return InputValidator.parseNumberInput(input)
+        } catch (e: IllegalArgumentException) {
+            println(e.message)
+            createBonusNumber()
         }
+        return 0
     }
 
     private fun createWinningLotto(): WinningLotto {
