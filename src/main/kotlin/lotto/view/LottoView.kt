@@ -29,6 +29,6 @@ class LottoView {
     }
 
     fun printMyRateReturn(lottoResult: LottoResult) {
-        println(lottoResult.rateReturn())
+        println("총 수익률은 ${lottoResult.rateReturn()}%입니다.")
     }
 }
