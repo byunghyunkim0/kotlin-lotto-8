@@ -154,12 +154,12 @@ Input
 
 Validator
 
-- [ ] `validateLottoNumber()`: 로또 구매 금액 입력, 보너스 번호 입력을 검증하는 메서드
+- [ ] `parseNumberInput()`: 로또 구매 금액 입력, 보너스 번호 입력을 검증하는 메서드
     - [ ] 아무 입력이 없는 경우 예외 처리
     - [ ] 숫자가 아닌 문자가 입력되는 경우 예외 처리
-- [ ] `validateLottoWinningNumbers()`: 로또 당첨 번호 입력을 검증하는 메서드
+- [ ] `parseNumbersInput()`: 로또 당첨 번호 입력을 검증하는 메서드
     - [ ] 아무 입력이 없는 경우 예외 처리
-    - [ ] 6개의 숫자가 입력 되지 않은 경우 예외 처리
+    - [ ] 숫자가 입력 되지 않은 경우 예외 처리
 
 ### Controller
 
