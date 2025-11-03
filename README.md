@@ -130,8 +130,8 @@ Service
 
 Validator
 
-- [ ] `validateLottoNumbers()`: 중복된 로또 숫자를 검증하는 메서드
-- [ ] `validateLottoBonusNumber()`: 보너스 번호가 당첨 번호에 중복되는지 검증하는 메서드
+- [ ] ~~`validateLottoNumbers()`: 중복된 로또 숫자를 검증하는 메서드~~
+- [ ] ~~`validateLottoBonusNumber()`: 보너스 번호가 당첨 번호에 중복되는지 검증하는 메서드~~
 
 ### View
 
