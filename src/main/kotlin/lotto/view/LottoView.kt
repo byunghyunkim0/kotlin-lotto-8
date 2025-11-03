@@ -27,4 +27,8 @@ class LottoView {
             println(it.description(count))
         }
     }
+
+    fun printMyRateReturn(lottoResult: LottoResult) {
+        println(lottoResult.rateReturn())
+    }
 }

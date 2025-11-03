@@ -150,7 +150,7 @@ Input
     - [x] `camp.nextstep.edu.missionutils.Console`의 `readLine()` 사용
 - [x] `printMyLottoNumbers()`: 구매한 로또의 개수와 번호들을 출력하는 메서드
 - [x] `printMyWinningLotto()`: 현재 당첨된 로또의 통계를 출력하는 메서드
-- [ ] `printMyRateReturn()`: 수익률을 출력하는 메서드
+- [x] `printMyRateReturn()`: 수익률을 출력하는 메서드
 
 Validator
 
