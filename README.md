@@ -166,4 +166,4 @@ Validator
 - [ ] `run()`: Service의 로직 처리, View에 결과 전달, 예외 처리
 - [x] `amountInput()`: 로또 금액을 받고 오류 처리하는 Controller
 - [x] `winningNumbersInput()`: 로또 당첨 번호를 받고 오류 처리하는 Controller
-- [ ] `bonusNumberInput()`: 보너스 번호를 받고 오류 처리하는 Controller
+- [x] `bonusNumberInput()`: 보너스 번호를 받고 오류 처리하는 Controller
