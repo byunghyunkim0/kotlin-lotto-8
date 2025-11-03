@@ -116,11 +116,11 @@ Class
     - [x] 로또 번호가 1~45 사이의 숫자가 아니라면 예외 처리
     - [x] 보너스 번호가 `winningNumbers`와 중복되는 경우 예외 처리
 
-- [ ] `LottoResult`: 로또 결과를 저장하는 객체
+- [x] `LottoResult`: 로또 결과를 저장하는 객체
     - [x] `ranks`: 당첨된 로또의 결과를 저장하는 Map
     - [x] `getCount()`: 당첨된 로또의 개수를 구하는 메서드
     - [x] `totalPrize()`: 당첨된 로또의 전체 당첨금을 구하는 메서드
-    - [ ] `rateReturn()`: 로또의 수익률을 구하는 메서드
+    - [x] `rateReturn()`: 로또의 수익률을 구하는 메서드
 
 Service
 
