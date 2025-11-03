@@ -29,9 +29,8 @@ class LottoController(
             return lottoService.buyLotto(amount)
         } catch (e: IllegalArgumentException) {
             println(e.message)
-            createLottoNumbers()
+            return createLottoNumbers()
         }
-        return emptyList()
     }
 
     private fun createWinningNumbers(): Lotto {
@@ -42,9 +41,8 @@ class LottoController(
             return Lotto(winningLotto)
         } catch (e: IllegalArgumentException) {
             println(e.message)
-            createWinningNumbers()
+            return createWinningNumbers()
         }
-        return Lotto(emptyList())
     }
 
     private fun createBonusNumber(): Int {
@@ -54,23 +52,22 @@ class LottoController(
             return InputValidator.parseNumberInput(input)
         } catch (e: IllegalArgumentException) {
             println(e.message)
-            createBonusNumber()
+            return createBonusNumber()
         }
-        return 0
     }
 
     private fun createWinningLotto(): WinningLotto {
-        while (true) {
-            try {
-                val winningNumbers = createWinningNumbers()
-                val bonusNumber = createBonusNumber()
+        try {
+            val winningNumbers = createWinningNumbers()
+            val bonusNumber = createBonusNumber()
 
-                return WinningLotto(winningNumbers, bonusNumber)
-            } catch (e: IllegalStateException) {
-                println(e.message)
-            } catch (e: IllegalArgumentException) {
-                println(e.message)
-            }
+            return WinningLotto(winningNumbers, bonusNumber)
+        } catch (e: IllegalStateException) {
+            println(e.message)
+            return createWinningLotto()
+        } catch (e: IllegalArgumentException) {
+            println(e.message)
+            return createWinningLotto()
         }
     }
 }
