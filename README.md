@@ -126,7 +126,7 @@ Service
 
 - [x] `buyLottos()`: 로또 금액에 맞는 로또를 구매하는 메서드
     - `pickUniqueNumbersInRange()`을 활용하여 로또 생성
-- [ ] `calLottoNumbers()`: 로또 당첨 결과를 계산하는 메서드
+- [x] `calLottoNumbers()`: 로또 당첨 결과를 계산하는 메서드
 
 Validator
 

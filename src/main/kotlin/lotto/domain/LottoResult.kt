@@ -1,7 +1,8 @@
 package lotto.domain
 
 class LottoResult(
-    private val ranks: Map<LottoRank, Int>
+    private val ranks: Map<LottoRank, Int>,
+    private val lottoCount: Int
 ) {
 
     fun getCount(rank: LottoRank): Int {
@@ -12,7 +13,7 @@ class LottoResult(
         return ranks.entries.sumOf { (rank, count) -> rank.prize * count }
     }
 
-    fun rateReturn(amount: Int): Double {
-        return (totalPrize().toDouble() / amount) * 100
+    fun rateReturn(): Double {
+        return (totalPrize().toDouble() / (lottoCount * 1000L)) * 100
     }
 }
