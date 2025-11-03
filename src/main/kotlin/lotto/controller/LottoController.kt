@@ -68,6 +68,8 @@ class LottoController(
                 return WinningLotto(winningNumbers, bonusNumber)
             } catch (e: IllegalStateException) {
                 println(e.message)
+            } catch (e: IllegalArgumentException) {
+                println(e.message)
             }
         }
     }
