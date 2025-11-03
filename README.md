@@ -145,7 +145,7 @@ Enum
 
 Input
 
-- [ ] `printGuidanceMessage()`: 안내 문구를 출력하는 메서드
+- [x] `printGuidanceMessage()`: 안내 문구를 출력하는 메서드
 - [x] `getLottoInput()`: 모든 입력을 처리하는 메서드
     - [x] `camp.nextstep.edu.missionutils.Console`의 `readLine()` 사용
 - [ ] `printMyLottoNumbers()`: 구매한 로또의 개수와 번호들을 출력하는 메서드
