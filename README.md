@@ -119,7 +119,7 @@ Class
 - [ ] `LottoResult`: 로또 결과를 저장하는 객체
     - [x] `ranks`: 당첨된 로또의 결과를 저장하는 Map
     - [x] `getCount()`: 당첨된 로또의 개수를 구하는 메서드
-    - [ ] `totalPrize()`: 당첨된 로또의 전체 당첨금을 구하는 메서드
+    - [x] `totalPrize()`: 당첨된 로또의 전체 당첨금을 구하는 메서드
     - [ ] `rateReturn()`: 로또의 수익률을 구하는 메서드
 
 Service
