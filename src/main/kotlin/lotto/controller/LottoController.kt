@@ -12,6 +12,13 @@ class LottoController(
     private val lottoService: LottoService
 ) {
     fun run() {
+        val lottoNumbers = createLottoNumbers()
+        lottoView.printMyLottoNumbers(lottoNumbers)
+
+        val winningLotto = createWinningLotto()
+        val lottoResult = lottoService.calLottoNumbers(lottoNumbers, winningLotto)
+        lottoView.printMyWinningLotto(lottoResult)
+        lottoView.printMyRateReturn(lottoResult)
     }
 
     private fun createLottoNumbers(): List<Lotto> {
