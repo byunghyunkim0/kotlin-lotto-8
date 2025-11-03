@@ -23,6 +23,9 @@ class LottoView {
     fun printMyWinningLotto(lottoResult: LottoResult) {
         printGuidanceMessage(GuidanceMessage.Statistic)
         LottoRank.entries.forEach {
+            if (it == LottoRank.DEFAULT) {
+                return@forEach
+            }
             val count = lottoResult.getCount(it)
             println(it.description(count))
         }
